@@ -4,6 +4,12 @@ burgerIcon.onclick = function () {
     navigation.classList.toggle("active");
 };
 
+document.querySelectorAll("#nav a").forEach(link => {
+    link.onclick = function () {
+        navigation.classList.remove("active");
+    };
+});
+
 document.querySelectorAll("img").forEach(img => {
     if (!img.alt) {
         let fileName = img.src.split("/").pop();

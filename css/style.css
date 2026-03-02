@@ -365,24 +365,24 @@ header .container div nav ul li a:hover {
     color: var(--paragraph-color);
 }
 /* end plans section */
-/* start gallary section */
-.gallary {
+/* start gallery section */
+.gallery {
     padding: var(--section-padding) 0;
     background: var(--section-color);
 }
-.gallary .slider {
+.gallery .slider {
     overflow: hidden;
     width: 100%;
 }
-.gallary .slider-track {
+.gallery .slider-track {
     display: flex;
     gap: 20px;
     animation: scroll 20s linear infinite alternate;
 }
-.gallary .slider-track:hover {
+.gallery .slider-track:hover {
     animation-play-state: paused;
 }
-.gallary .slider-track img {
+.gallery .slider-track img {
     width: 300px;
     height: 250px;
     object-fit: cover;
@@ -400,7 +400,7 @@ header .container div nav ul li a:hover {
         -o-transform: translateX(-50%);
 }
 }
-/* end gallary section */
+/* end gallery section */
 /* start about section */
 .about {
     padding: var(--section-padding) 0;
